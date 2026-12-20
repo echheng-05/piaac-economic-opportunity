@@ -25,3 +25,9 @@ December 19, 2026:
 - Recompiled revised source locally with pdfLaTeX and BibTeX to a 20-page PDF. Final log contained no undefined citation/reference or overfull-box warnings. Rendered the first, conclusion, and appendix pages and confirmed placement and readability. No missing or uncited citation keys.
 - Compared all 27 aggregate output files against the prior verified build: no changes. Embedded HTML JSON matches 11,380 observations and models; JavaScript syntax passed. No raw or respondent-level data in the public archive.
 - Final updated Overleaf compilation, repository file upload, public Pages deployment and signed-out link checks must be performed after delivery.
+## Final publication verification — December 20, 2026
+
+- Confirmed that the public GitHub Pages report loads successfully.
+- Tested the interactive explorer using France and tertiary parental education.
+- Verified that the selected filters returned 602 respondents, a mean earnings decile of 6.67, and a top-earner share of 36.2%.
+- The displayed results matched the previously verified analytical outputs.
