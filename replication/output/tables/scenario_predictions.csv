@@ -1,0 +1,4 @@
+scenario,country,parent_education,education,age_group,numeracy,readiness,predicted_decile,predicted_probability,outside_observed_marginal_range
+A — lower educational attainment,France,Below upper secondary,Below upper secondary,35–44,230,2.0,4.332904213858743,0.08102622278851518,False
+B — middle educational attainment,France,Secondary / post-secondary,Upper / post-secondary,35–44,270,2.0,5.622684265445844,0.16673754158464849,False
+C — tertiary educational attainment,France,Tertiary,Tertiary,35–44,310,2.0,7.642161990364087,0.46617273759719524,False

@@ -1,0 +1,2 @@
+# Data (omitted from public archive)
+Download the original four OECD PIAAC public-use CSVs by running `python replication/code/01_download.py` from the project root. Direct source URLs and expected hashes are in code/01_download.py and output/tables/file_facts.csv. Save raw files in data/raw and keep them unchanged. The master script builds data/processed/analysis_private.csv locally. Neither raw nor processed respondent-level data should be committed to GitHub.

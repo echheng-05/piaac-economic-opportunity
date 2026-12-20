@@ -1,0 +1,15 @@
+term,scenario_A_design,rank_contribution,probability_contribution
+Intercept,1.0,-1.6431534110686363,-0.49414702094908863
+Numeracy (10 points),23.0,3.3820348103757265,0.38549589458890804
+Readiness (1 index unit),2.0,0.1926659447324314,0.019821783275286758
+parent_education: Secondary / post-secondary,0.0,0.0,0.0
+parent_education: Tertiary,0.0,0.0,0.0
+education: Upper / post-secondary,0.0,0.0,0.0
+education: Tertiary,0.0,0.0,0.0
+age_group: 25–34,0.0,0.0,0.0
+age_group: 35–44,1.0,2.401356869819222,0.16985556587340903
+age_group: 45–54,0.0,0.0,0.0
+age_group: 55–65,0.0,0.0,0.0
+country: Spain,0.0,0.0,0.0
+country: Germany,0.0,-0.0,-0.0
+country: United States,0.0,-0.0,-0.0

@@ -1,0 +1,19 @@
+# Exploration plan — candidate rationale and actual findings (AI-assisted draft)
+The suggested rationale is retrospective and is not presented as the student’s actual pre-exploration expectations. The final column reports actual outputs. Review, verify and put the explanations in your own words. See replication/output/tables.
+
+| Question | Variables | Output / chart | What I expect | What I found |
+|---|---|---|---|---|
+| 1. How are earnings deciles distributed across countries? | rank, country | q01; faceted bars | Could differ due to missingness and employment selection. | The pooled mean is 5.71; top-two share 22.0% (n=11,380); France 24.0% (n=3,126) and Spain 20.5% (n=2,421). |
+| 2. What are the center and spread of outcomes, skills, readiness and training? | numeric variables | q02; summary table | Examine typical levels and variability, no specific direction. | Mean rank 5.71, median 6; mean numeracy proxy 268.75, SD 49.29; training participation 57.3% (n=11,380). |
+| 3. How does relative earnings rank vary by parental education? | rank, parents | q03; group means | Higher parent education plausibly associated with higher rank. | Mean rank 5.30 (n=3,755) for lowest parent category vs 6.18 (n=3,190) for tertiary parent. |
+| 4. How does own education relate to earnings rank? | rank, education | q04; box plots | Higher own education plausibly associated with higher rank. | Mean rank 4.07 (n=1,763) for lowest vs 7.12 (n=4,710) for tertiary; the ranges overlap. |
+| 5. Does earnings rank vary with numeracy across countries? | rank, numeracy, country | q05; binned scatter | Higher numeracy plausibly associated with higher rank. | France mean rank 4.19 (n=247) in 150–199 bin, 7.06 (n=798) in 300–349 bin. |
+| 6. How does readiness relate to earnings rank and high-earner share? | readiness, rank, top | q06; group means | Higher readiness could relate to rank, not necessarily linearly. | Top share 14.1% (n=2,161) below 1.5 vs 26.1% (n=2,567) in 2.5–3.49; highest band 24.3% (n=921). |
+| 7. How do training participants compare with nonparticipants? | training, rank, top | q07; group means | Participants might have higher earnings due to access and job selection. | Participants mean rank 6.35 (n=6,524) vs 4.87 (n=4,856), possibly employer/access selection. |
+| 8. Does the parental education pattern hold across countries? | parent, country, rank | q08; grouped bars | Positive gaps may vary by context. | Tertiary vs lowest parental gap in mean rank: France 1.05, Germany 0.85, Spain 1.22, US 1.63; all positive. |
+| 9. How does top-earner share differ across age bands and countries? | age, country, top | q09; ordered lines | Older groups may have higher ranks due to experience. | US top share 2.0% (n=355) at 16–24 vs 30.5% (n=459) at 55–65; cross-section only. |
+| 10. How is own education associated with parent's education? | parent and own categories | q10; stacked bars | Higher parental education may accompany higher own education. | Tertiary own attainment: 1,037/3,755 (27.6%) with lowest parental education and 1,982/3,190 (62.1%) with tertiary-educated parent. |
+| 11. How different are country complete-case averages and skill summaries? | country, numeric measures | q11; summary table | No directional national ordering hypothesized. | Complete-case mean rank France 5.89 (n=3,126), Germany 5.70 (n=3,112), Spain 5.55 (n=2,421), US 5.66 (n=2,721). |
+| 12. Which numerical measures tend to move together? | rank, top, literacy, numeracy, readiness, training | q12; heat map | Skill measures may correlate with both targets and one another. | Numeracy–rank 0.365; literacy–rank 0.318; readiness–rank 0.111; literacy–numeracy 0.902, all n=11,380. |
+
+Check q01 by filtering country and decile; share = count / country count. Check q08 by filtering a particular country and parental education group, then average earnings_decile and count rows. Groups with n < 30 flagged in tables.

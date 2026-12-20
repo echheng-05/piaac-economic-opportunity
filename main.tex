@@ -1,0 +1,37 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage{amsmath,graphicx,booktabs,tabularx,array,xcolor,caption,longtable,float,natbib}
+\usepackage[colorlinks=true,linkcolor=navy,citecolor=navy,urlcolor=accent]{hyperref}
+\definecolor{navy}{HTML}{233C53}
+\definecolor{accent}{HTML}{20836C}
+\definecolor{review}{HTML}{855C17}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\graphicspath{{replication/output/figures/}}
+\newcommand{\plot}[3]{\begin{figure}[H]\centering\includegraphics[width=0.82\linewidth]{#1}\caption{#2}\label{#3}\end{figure}}
+\newcommand{\resulttable}[1]{\input{replication/output/latex/#1.tex}}
+\input{replication/output/latex/narrative_facts.tex}
+\title{\color{navy}\textbf{Beyond Family Background}\\[5pt]\Large An International Analysis of Economic Opportunity}
+\author{Emma Chheng \\ BUAN 314/370}
+\date{December 2026}
+\begin{document}
+\maketitle
+\noindent\small\textit{AI assistance is disclosed in Appendix~\ref{sec:ai}.}\normalsize
+\input{sections/abstract}
+\clearpage
+\tableofcontents
+\clearpage
+\input{sections/introduction}
+\input{sections/literature_review}
+\input{sections/data}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusion}
+\clearpage
+\bibliographystyle{plainnat}
+\bibliography{references}
+\clearpage
+\appendix
+\input{sections/appendix}
+\end{document}

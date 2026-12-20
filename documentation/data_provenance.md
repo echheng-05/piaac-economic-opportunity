@@ -1,0 +1,12 @@
+# Data provenance
+- Publisher: Organisation for Economic Co-operation and Development (OECD); Programme for the International Assessment of Adult Competencies (PIAAC), Survey of Adult Skills. Cycle 1, Round 1, 2011–12 (most participating countries collected August 2011–March 2012).
+- Population: adult survey respondents aged 16–65 in France, Spain, Germany, and the United States. One record represents one survey participant, with background questionnaire and assessment-derived information.
+- Official landing page: https://www.oecd.org/en/data/datasets/piaac-1st-cycle-database.html
+- Official CSV directory: https://webfs.oecd.org/piaac/cy1-puf-data/CSV/
+- Official terms: https://www.oecd.org/en/about/terms-conditions.html
+- Documentation: International-Codebook-PIAAC-Public-use-File-Variables-and-Values_Feb2023.xlsx and List_of_missing_variables_in_PUF_by_country.xls; provided by the student. Re-download documentation from the official landing page.
+- Acquisition: student uploaded four original CSVs and two documentation workbooks on December 19, 2026. Exact original download time is not known and is not invented. Local canonical names remove browser-added '(1)' suffixes without altering bytes. Directory sizes match uploads. Direct download is implemented in replication/code/01_download.py; external download has not been executed in this environment.
+- Release: directory listing shows July 11, 2016 for France, Spain and USA 2012; Germany file version shown in official directory. CSV hashes and size are in replication/output/tables/file_facts.csv.
+- Terms: OECD general data-use terms permit copying and adapting except when additional conditions apply; the publisher notes that third-party restrictions may exist. Keep country microdata and all respondent-level derived data out of the public repository, retain only aggregate outputs and link to official downloads. Do not disclose respondents' identifiers.
+- Citation: OECD (2013), Survey of Adult Skills (PIAAC), Cycle 1, Round 1, Public Use Files, France, Spain, Germany and United States (2012), OECD, Paris. https://www.oecd.org/en/data/datasets/piaac-1st-cycle-database.html
+- Technical reference: OECD, PIAAC Technical Report, 2016, chapter 18, Analysis of Data with Plausible Values. https://www.oecd.org/content/dam/oecd/en/about/programmes/edu/piaac/technical-reports/cycle-1/PIAAC_Technical_Report_2016.pdf

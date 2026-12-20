@@ -1,0 +1,38 @@
+Both fitted OLS models use 11,380 observations. The decile model R-squared is 0.321; RMSE is 2.358 deciles. The linear probability model R-squared is 0.200; accuracy 80.5\% vs majority baseline 78.0\%; outside [0,1] 1,443 (12.7\%). Estimated probabilities range from -0.334 to 0.682.
+\begin{table}[H]\centering\caption{OLS fitted coefficients}\label{tab:coefficients}\small\begin{tabular}{lrr}\toprule
+Coefficient & Rank OLS & Probability OLS \\ \midrule
+Intercept & -1.6432 & -0.4941 \\
+Numeracy (10 points) & 0.1470 & 0.0168 \\
+Readiness (1 index unit) & 0.0963 & 0.0099 \\
+parent\_education: Secondary / post-secondary & 0.1832 & 0.0153 \\
+parent\_education: Tertiary & 0.1768 & 0.0401 \\
+education: Upper / post-secondary & 0.5184 & 0.0034 \\
+education: Tertiary & 1.9561 & 0.2110 \\
+age\_group: 25--34 & 1.4817 & 0.0386 \\
+age\_group: 35--44 & 2.4014 & 0.1699 \\
+age\_group: 45--54 & 2.9096 & 0.2430 \\
+age\_group: 55--65 & 3.1304 & 0.2662 \\
+country: Spain & 0.0488 & 0.0007 \\
+country: Germany & -0.3387 & -0.0385 \\
+country: United States & -0.2238 & -0.0316 \\
+\bottomrule\end{tabular}\par
+\end{table}
+\section*{Fitted equations and classification}
+N is numeracy in 10-point increments, R is the readiness index. P, E, A are indicator variables for parental education, respondent education and age bands (excluding the first category); S, G, U indicate Spain, Germany and the USA, with France as reference. Each indicator equals one for its named group and zero otherwise. \begin{equation}\label{eq:fittedRank}\begin{aligned}\hat y &=-1.6432+0.1470N+0.0963R+0.1832P_2+0.1768P_3+0.5184E_2+1.9561E_3\\ &+1.4817A_2+2.4014A_3+2.9096A_4+3.1304A_5+0.0488S-0.3387G-0.2238U\end{aligned}\end{equation}\begin{equation}\label{eq:fittedLpm}\begin{aligned}\hat p &=-0.4941+0.0168N+0.0099R+0.0153P_2+0.0401P_3+0.0034E_2+0.2110E_3\\ &+0.0386A_2+0.1699A_3+0.2430A_4+0.2662A_5+0.0007S-0.0385G-0.0316U\end{aligned}\end{equation}\begin{table}[H]\centering\caption{Classification at the 0.5 cutoff}\label{tab:classification}\small\begin{tabular}{lrr}\toprule
+Actual class & Predicted no & Predicted yes \\ \midrule
+Actual no & 8,617 & 255 \\
+Actual yes & 1,961 & 547 \\
+\bottomrule\end{tabular}\par
+\end{table}
+\clearpage
+\plot{fig08_actual_predicted.pdf}{Predicted and actual ranks, aggregated counts.}{fig:fit}
+\plot{fig09_residuals.pdf}{Residuals against fitted values.}{fig:resid}
+\clearpage
+\plot{fig10_lpm_distribution.pdf}{Unclipped probability distributions by actual class.}{fig:lpm}
+\begin{table}[H]\centering\caption{Three illustrative respondent profiles}\label{tab:scenarios}\small\begin{tabular}{lrr}\toprule
+Scenario & Fitted rank & Probability \\ \midrule
+A --- lower educational attainment & 4.33 & 8.1\% \\
+B --- middle educational attainment & 5.62 & 16.7\% \\
+C --- tertiary educational attainment & 7.64 & 46.6\% \\
+\bottomrule\end{tabular}\par
+\end{table}

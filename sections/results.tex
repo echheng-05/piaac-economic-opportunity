@@ -1,0 +1,46 @@
+\section{Results}\label{sec:results}
+\subsection{Earnings rank distribution}
+\plot{fig01_earnings_distribution.pdf}{Distribution of hourly earnings deciles in each country (complete cases).}{fig:dist}
+The overall average rank is \MeanRank{} with median \MedianRank{}, and \TopShare{} of the \CompleteN{} respondents are in the top two deciles. Figure \ref{fig:dist} shows differences in the retained national samples, with a top-earner share of \FranceTop{} in France (\FranceN{} adults) and \SpainTop{} in Spain (\SpainN{} adults). Table \ref{tab:distribution} gives the denominators for all four countries. Because earnings ranks are constructed nationally, France's higher share does not mean that its workers earn more in absolute terms. Reporting, employment composition and complete-case selection can all change the distribution.
+\resulttable{distribution_facts}
+\clearpage
+\subsection{Parental education}
+\plot{fig02_parent_country.pdf}{Mean hourly earnings rank by parental education and country.}{fig:parent}
+Figure \ref{fig:parent} and Table \ref{tab:parent} show that respondents whose parents have more education generally have higher earnings ranks. The pooled average is \ParentLowRank{} for those with parents below upper secondary (\ParentLowN{} adults), compared with \ParentHighRank{} for those with tertiary-educated parents (\ParentHighN{} adults). In the United States the gap is \USGap{} deciles, versus \GermanyGap{} in Germany, \FranceGap{} in France and \SpainGap{} in Spain. The pattern is consistent with the idea that early resources matter, but group sizes differ substantially across countries, and parental education is not a direct measure of family income. Higher own education and differences in occupation may help account for these gaps.
+\resulttable{parent_table}
+\clearpage
+\subsection{Respondent education}
+\plot{fig03_own_education.pdf}{Earnings rank distribution by own education and country.}{fig:education}
+The gap by respondents' own education is more pronounced. Table \ref{tab:education} reports an average rank of \OwnHighRank{} among tertiary-educated adults (\OwnHighN{}) versus \OwnLowRank{} among those below upper secondary (\OwnLowN{}). Their top-earner shares are \OwnHighTop{} and \OwnLowTop{}, respectively. In France, for example, the median in Figure \ref{fig:education} is \BoxHighMed{} for tertiary respondents (\BoxHighN{}) and \BoxLowMed{} for those below upper secondary (\BoxLowN{}). The distributions overlap, so formal education is not a guarantee of high earnings. Career field, work experience and existing family resources could explain part of the difference.
+\resulttable{education_table}
+\clearpage
+\subsection{Numeracy and learning behavior}
+\plot{fig04_numeracy.pdf}{Mean numeracy proxy and mean earnings rank by score bin and country; bins with fewer than 30 cases omitted.}{fig:num}
+The points in Figure \ref{fig:num} generally slope upward. In France, respondents in the numeracy proxy interval from 150 to below 200 average rank \NumLowRank{} (\NumLowN{} cases), while the interval from 300 to below 350 averages \NumHighRank{} (\NumHighN{} cases). That pattern may reflect education and experience as well as skills. It does not mean a specified increase in an individual's score would raise the person's wage.
+
+Readiness to learn has a less pronounced relationship. The top-earner share rises from \ReadyLowTop{} among respondents below 1.5 on the index (\ReadyLowN{}) to \ReadyMidTop{} among those in the 2.5--3.49 band (\ReadyMidN{}), and falls slightly to \ReadyHighTop{} in the highest band (\ReadyHighN{}). Training participation is a separate variable. Table \ref{tab:training} shows participants mean rank \TrainYesRank{} (\TrainYesN{}) compared to \TrainNoRank{} for nonparticipants (\TrainNoN{}). Workers with supportive employers or already higher-paying jobs may be more likely to receive training; the survey does not establish that training created the difference.
+\resulttable{learning_table}
+\clearpage
+\subsection{Intergenerational education}
+\plot{fig05_education_cross.pdf}{Own education shares within parental education groups.}{fig:cross}
+Figure \ref{fig:cross} identifies an important connection between family background and respondents' own education. Among \ParentLowN{} respondents whose parents are below upper secondary, \LowCrossN{} attained tertiary education (\LowCrossShare{}). Among \ParentHighN{} respondents with a tertiary-educated parent, \HighCrossN{} attained tertiary education (\HighCrossShare{}). These are percentages within each parental education group, not shares of the entire sample. The gap raises questions about access to educational resources, while the overlap shows that family background does not completely determine attainment.
+\clearpage
+\subsection{Age and earnings rank}
+\plot{fig06_age.pdf}{Share in deciles 9--10 by age band and country.}{fig:age}
+Figure \ref{fig:age} suggests that high earnings are more common among older workers in the retained sample. In the United States, \YoungTop{} of workers aged 16--24 (\YoungN{}) were in the top two deciles, compared with \OldTop{} of those aged 55--65 (\OldN{}). Experience, seniority and labor-force selection are plausible explanations. Comparing age bands at one date is not the same as following the same individuals throughout their careers.
+\clearpage
+\subsection{Correlation screen}
+\plot{fig07_correlation.pdf}{Pearson correlations among numeric variables and binary indicators, complete cases.}{fig:corr}
+In Figure \ref{fig:corr} and Table \ref{tab:corr}, numeracy has a correlation of \NumCorr{} with hourly earnings rank and \NumCorrTop{} with top-earner status. Literacy correlates \LitCorr{} with rank; literacy and numeracy correlate \SkillCorr{} with each other, suggesting they capture overlapping information. Readiness has the weaker rank correlation of \ReadyCorr{}, and training participation correlates \TrainCorr{} with rank. The two outcomes are related by construction. These are pairwise associations, not evidence of independent or causal drivers. Numeracy was retained as the one approved skill proxy rather than including two highly related skill domains.
+\resulttable{corr_table}
+\clearpage
+\subsection{Predictive models}
+Table \ref{tab:coefficients} reports the fitted coefficients for Equations \ref{eq:rank} and \ref{eq:lpm}; Equations \ref{eq:fittedRank} and \ref{eq:fittedLpm} give their fitted forms. Table \ref{tab:classification} is the confusion matrix. Figures \ref{fig:fit}, \ref{fig:resid} and \ref{fig:lpm} illustrate the fit, errors and probability distribution. Table \ref{tab:scenarios} gives three illustrative profiles.
+\resulttable{model_results}
+Holding the other modeled factors constant, tertiary education is associated with \OwnSlope{} higher hourly earnings deciles and \OwnSlopeProb{} percentage points greater fitted probability of being a top earner, relative to below upper secondary. The tertiary-parent category is associated with only \ParentSlope{} additional deciles in the regression and \ParentSlopeProb{} percentage points in the LPM after adjustment. The smaller conditional parental association could reflect shared information with own education and skills; it does not show that parental background is unimportant or identify a mediated causal effect.
+
+A ten-point difference in the numeracy proxy is associated with \NumSlope{} additional deciles and \NumSlopeProb{} percentage points greater fitted probability. A one-unit readiness difference corresponds to \ReadySlope{} deciles and \ReadySlopeProb{} percentage points. The older age category of 55--65 is associated with \AgeSlope{} additional deciles relative to ages 16--24. These are conditional sample associations, and the models omit factors such as occupation and experience.
+
+The numeric model explains \RankFit{} of variation in the outcome; the typical prediction error as measured by RMSE is \RankError{} deciles. The LPM explains \LpmFit{} of binary variation and achieves \Accuracy{} accuracy compared with the \Baseline{} baseline. This apparent accuracy masks low ability to identify top earners: only \TruePos{} of \ActualPos{} actual high earners were classified correctly (\Recall{}), and \FalseNeg{} were missed. Moreover, \OutsideN{} fitted probabilities (\OutsideShare{}) are outside the valid range. These numbers argue against operational use of this classifier.
+
+For the hypothetical French respondents in Table \ref{tab:scenarios}, fitted ranks are \ScenarioARank{}, \ScenarioBRank{} and \ScenarioCRank{}, and fitted top-earner probabilities are \ScenarioAProb{}, \ScenarioBProb{} and \ScenarioCProb{}. The three profiles keep the same country, age band and readiness, and vary both education categories and numeracy together. These are predictions for illustrative combinations, not predicted effects of an intervention or estimates of real people's future earnings.

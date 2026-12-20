@@ -1,0 +1,10 @@
+variable_1,variable_2,correlation,n
+literacy,numeracy,0.9017623715948935,11380
+earnings_decile,top_earner,0.7037338799606532,11380
+earnings_decile,numeracy,0.3650006435296164,11380
+earnings_decile,literacy,0.3175310924012425,11380
+top_earner,numeracy,0.2910575009057586,11380
+numeracy,training_yes,0.2660132731670729,11380
+literacy,training_yes,0.26523535892993166,11380
+earnings_decile,training_yes,0.2558124436106896,11380
+top_earner,literacy,0.2520015397063749,11380

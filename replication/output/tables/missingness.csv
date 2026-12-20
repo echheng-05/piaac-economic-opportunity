@@ -1,0 +1,41 @@
+country,variable,invalid_or_missing,raw_rows
+France,country,0,6993
+France,earnings_decile,3213,6993
+France,parent_education,1241,6993
+France,education,77,6993
+France,age_group,0,6993
+France,gender,0,6993
+France,readiness,128,6993
+France,training,403,6993
+France,literacy,86,6993
+France,numeracy,86,6993
+Spain,country,0,6055
+Spain,earnings_decile,3546,6055
+Spain,parent_education,274,6055
+Spain,education,90,6055
+Spain,age_group,0,6055
+Spain,gender,0,6055
+Spain,readiness,125,6055
+Spain,training,355,6055
+Spain,literacy,84,6055
+Spain,numeracy,84,6055
+Germany,country,0,5465
+Germany,earnings_decile,2013,5465
+Germany,parent_education,468,5465
+Germany,education,90,5465
+Germany,age_group,0,5465
+Germany,gender,0,5465
+Germany,readiness,93,5465
+Germany,training,473,5465
+Germany,literacy,86,5465
+Germany,numeracy,86,5465
+United States,country,0,5010
+United States,earnings_decile,2153,5010
+United States,parent_education,337,5010
+United States,education,116,5010
+United States,age_group,0,5010
+United States,gender,0,5010
+United States,readiness,120,5010
+United States,training,296,5010
+United States,literacy,112,5010
+United States,numeracy,112,5010

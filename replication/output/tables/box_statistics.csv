@@ -1,0 +1,13 @@
+country,education,n,q1,median,q3,low,high,small_group
+France,Below upper secondary,490.0,2.0,4.0,6.0,1.0,10.0,False
+France,Tertiary,1297.0,5.0,8.0,9.0,1.0,10.0,False
+France,Upper / post-secondary,1339.0,3.0,5.0,7.0,1.0,10.0,False
+Germany,Below upper secondary,225.0,1.0,3.0,5.0,1.0,10.0,False
+Germany,Tertiary,1146.0,6.0,8.0,9.0,2.0,10.0,False
+Germany,Upper / post-secondary,1741.0,3.0,5.0,7.0,1.0,10.0,False
+Spain,Below upper secondary,887.0,2.0,4.0,6.0,1.0,10.0,False
+Spain,Tertiary,996.0,5.0,8.0,9.0,1.0,10.0,False
+Spain,Upper / post-secondary,538.0,3.0,5.0,7.0,1.0,10.0,False
+United States,Below upper secondary,161.0,2.0,3.0,5.0,1.0,9.0,False
+United States,Tertiary,1271.0,5.0,7.0,9.0,1.0,10.0,False
+United States,Upper / post-secondary,1289.0,2.0,4.0,7.0,1.0,10.0,False
